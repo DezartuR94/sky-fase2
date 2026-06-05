@@ -82,9 +82,15 @@ def crear_cliente():
 @clientes_bp.get("/clientes/<int:cliente_id>")
 def obtener_cliente(cliente_id: int):
     clientes = load_clientes()
-    cliente = next((item for item in clientes if item["id"] == cliente_id), None)
+
+    cliente = next(
+        (item for item in clientes if item["id"] == cliente_id),
+        None,
+    )
+
     if cliente is None:
         return jsonify({"error": "Cliente no encontrado."}), 404
+
     return jsonify(cliente), 200
 
 
@@ -114,7 +120,11 @@ def actualizar_cliente(cliente_id: int):
 @clientes_bp.delete("/clientes/<int:cliente_id>")
 def eliminar_cliente(cliente_id: int):
     clientes = load_clientes()
-    cliente = next((item for item in clientes if item["id"] == cliente_id), None)
+    cliente = next(
+        (item for item in clientes if item["id"] == cliente_id),
+        None,
+    )
+
     if cliente is None:
         return jsonify({"error": "Cliente no encontrado."}), 404
 
