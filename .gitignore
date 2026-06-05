@@ -1,6 +1,6 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
 *.pyd
 *.log
@@ -31,9 +31,3 @@ docker-compose.override.yml
 dist/
 build/
 *.egg-info/
-
-# Git
-*.swp
-*.bakvenv/
-__pycache__/
-.pytest_cache/

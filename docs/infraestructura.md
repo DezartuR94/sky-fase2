@@ -101,19 +101,11 @@ Esto permite validar automáticamente la calidad del código y el correcto funci
 
 ## Captura 1 - Instancia EC2
 
-(Insertar captura aquí)
-
 ## Captura 2 - Security Group
-
-(Insertar captura aquí)
 
 ## Captura 3 - Endpoint Health
 
-(Insertar captura aquí)
-
 ## Captura 4 - GitHub Actions
-
-(Insertar captura aquí)
 
 # 10. Conclusión
 
