@@ -34,4 +34,6 @@ build/
 
 # Git
 *.swp
-*.bak
+*.bakvenv/
+__pycache__/
+.pytest_cache/
