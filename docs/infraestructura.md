@@ -65,12 +65,14 @@ Los pasos generales para el despliegue son:
 
 # 6. Comandos utilizados en EC2
 
+```bash
 sudo apt update
 sudo apt install python3 python3-pip git -y
 git clone URL_DEL_REPOSITORIO
 cd NOMBRE_DEL_REPOSITORIO
 pip3 install -r requirements.txt
 python3 -m app.main
+```
 
 # 7. Verificación de la Aplicación
 
@@ -95,6 +97,24 @@ Este workflow ejecuta:
 
 Esto permite validar automáticamente la calidad del código y el correcto funcionamiento de las pruebas cada vez que se realiza un push o un pull request hacia la rama main.
 
-# 9. Conclusión
+# 9. Evidencias
+
+## Captura 1 - Instancia EC2
+
+(Insertar captura aquí)
+
+## Captura 2 - Security Group
+
+(Insertar captura aquí)
+
+## Captura 3 - Endpoint Health
+
+(Insertar captura aquí)
+
+## Captura 4 - GitHub Actions
+
+(Insertar captura aquí)
+
+# 10. Conclusión
 
 La infraestructura propuesta permite ejecutar la aplicación Flask de Sky en la nube mediante AWS EC2. Además, se integran prácticas básicas de DevOps como control de versiones, pruebas automatizadas, validación de código, Docker e integración continua con GitHub Actions.
