@@ -129,11 +129,11 @@ Configuración de reglas de entrada permitiendo conexiones SSH (22) y acceso a l
 
 Conexión remota exitosa a la instancia Ubuntu mediante SSH utilizando una llave PEM.
 
-## Captura 6 - Estructura del Proyecto
+## Captura 6 - Endpoint Health
 
-![Estructura](images/TREE.png)
+![Endpoint Health](images/navegacion_conectada.png)
 
-Estructura de carpetas y archivos desplegados en la instancia EC2.
+Verificación del correcto funcionamiento de la aplicación mediante el endpoint /health accesible desde la IP pública.
 
 # 10. Conclusión
 
