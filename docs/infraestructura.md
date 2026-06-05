@@ -99,13 +99,41 @@ Esto permite validar automáticamente la calidad del código y el correcto funci
 
 # 9. Evidencias
 
-## Captura 1 - Instancia EC2
+## Captura 1 - Repositorio GitHub
 
-## Captura 2 - Security Group
+![Repositorio GitHub](images/GITHUB_CODE.png)
 
-## Captura 3 - Endpoint Health
+Repositorio público que contiene el código fuente, documentación, pruebas automatizadas, Dockerfile y configuración de GitHub Actions.
 
-## Captura 4 - GitHub Actions
+## Captura 2 - GitHub Actions
+
+![GitHub Actions](images/github_actions_verde.png)
+
+Pipeline CI ejecutado exitosamente con validaciones automáticas mediante flake8 y pytest.
+
+## Captura 3 - Instancia EC2
+
+![Instancia EC2](images/instancia_ejecucion.png)
+
+Instancia EC2 ejecutándose correctamente en AWS con todas las verificaciones de estado aprobadas.
+
+## Captura 4 - Security Group
+
+![Security Group](images/Security_Group.png)
+
+Configuración de reglas de entrada permitiendo conexiones SSH (22) y acceso a la aplicación Flask mediante el puerto 5000.
+
+## Captura 5 - Conexión SSH
+
+![Conexión SSH](images/SSH.png)
+
+Conexión remota exitosa a la instancia Ubuntu mediante SSH utilizando una llave PEM.
+
+## Captura 6 - Estructura del Proyecto
+
+![Estructura](images/TREE.png)
+
+Estructura de carpetas y archivos desplegados en la instancia EC2.
 
 # 10. Conclusión
 

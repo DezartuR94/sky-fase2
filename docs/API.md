@@ -1,6 +1,6 @@
 # Diseño de API REST
 
-## Proyecto Fase 1 – Fundamentos de DevOps
+## Proyecto Fase 1 y 2 – Fundamentos de DevOps
 
 ### Empresa Sky
 

@@ -1,6 +1,6 @@
 # Análisis de Dominio con Domain-Driven Design
 
-# Proyecto Fase 1 – Fundamentos de DevOps
+# Proyecto Fase 1 y 2– Fundamentos de DevOps
 
 # Empresa Sky – Diseño de Arquitectura de Microservicios
 
